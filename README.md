@@ -1,5 +1,11 @@
 # pyfroc
 
+[![CI](https://github.com/akchan/pyfroc/actions/workflows/ci.yml/badge.svg)](https://github.com/akchan/pyfroc/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/pyfroc)](https://pypi.org/project/pyfroc/)
+[![Python](https://img.shields.io/pypi/pyversions/pyfroc)](https://pypi.org/project/pyfroc/)
+[![License](https://img.shields.io/github/license/akchan/pyfroc)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/akchan/pyfroc/pulls)
+
 Python framework for FROC/AFROC analysis
 
 ## Table of contents
